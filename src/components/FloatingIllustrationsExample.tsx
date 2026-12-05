@@ -30,7 +30,7 @@ export default function FloatingIllustrationsExample() {
         <p className="eyebrow mb-6">A LITTLE ROOM TO DAYDREAM</p>
         <h2 id="floating-example-title">A slower kind<br/>of afternoon.</h2>
         <p className="mx-auto mt-6 max-w-xs">A good record, your favourite cup, and nowhere else you need to be.</p>
-        <a href="/#drinks" className="button filled mt-8">Find your favourite <span aria-hidden="true">↗</span></a>
+        <a href="/#drinks" className="button filled mt-8">Find your favourite</a>
       </div>
     </section>
   );
